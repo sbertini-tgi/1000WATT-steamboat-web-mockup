@@ -58,16 +58,17 @@
           <h2 class="h2">Real buyers, actively <br class="brk" />searching this valley.</h2>
         </div>
         <div class="arrows">
-          <button class="arrow-btn" aria-label="Previous">
+          <button class="arrow-btn" data-cards="prev" aria-label="Previous">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 5l-7 7 7 7"/></svg>
           </button>
-          <button class="arrow-btn" aria-label="Next">
+          <button class="arrow-btn" data-cards="next" aria-label="Next">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 5l7 7-7 7"/></svg>
           </button>
         </div>
       </div>
 
-      <div class="cards">
+      <div class="cards" id="buyer-cards">
+        <!-- BRIEF CARDS:START (tools/build-buyer-briefs.py) -->
         <!-- 01 -->
         <article class="card">
           <p class="card__no">No. 01</p>
@@ -76,7 +77,7 @@
           <div class="card__foot">
             <div class="card__row">
               <span class="card__price">$1.0M – $1.3M</span>
-              <a class="link-gold" href="#">Read the brief <span>→</span></a>
+              <a class="link-gold" href="brief-san-francisco-downsizing.html">Read the brief <span>→</span></a>
             </div>
             <div class="card__rule"></div>
             <p class="card__rep">Represented by <b>Shawn Bertini</b></p>
@@ -90,7 +91,7 @@
           <div class="card__foot">
             <div class="card__row">
               <span class="card__price">$1.8M – $2.3M</span>
-              <a class="link-gold" href="#">Read the brief <span>→</span></a>
+              <a class="link-gold" href="brief-dallas-first-valley.html">Read the brief <span>→</span></a>
             </div>
             <div class="card__rule"></div>
             <p class="card__rep">Represented by <b>Dean Laird</b></p>
@@ -104,7 +105,7 @@
           <div class="card__foot">
             <div class="card__row">
               <span class="card__price">$1.8M – $2.5M</span>
-              <a class="link-gold" href="#">Read the brief <span>→</span></a>
+              <a class="link-gold" href="brief-chicago-second-home.html">Read the brief <span>→</span></a>
             </div>
             <div class="card__rule"></div>
             <p class="card__rep">Represented by <b>Marci Valicenti</b></p>
@@ -113,17 +114,32 @@
         <!-- 04 -->
         <article class="card">
           <p class="card__no">No. 04</p>
-          <h3 class="h3 card__title">From Denver. Local, but not out.</h3>
-          <p class="card__desc">Local already, and telling themselves it is time. They want the main room to hold everyone, a mudroom that earns its keep, and a place that works from first snow to the last aspen turn.</p>
+          <h3 class="h3 card__title">From Denver. Moving up, not out.</h3>
+          <p class="card__desc">Local already, and ready for the house they kept telling themselves was later. They want views from the main room and a shop for the projects that never end.</p>
           <div class="card__foot">
             <div class="card__row">
               <span class="card__price">$1.4M – $1.8M</span>
-              <a class="link-gold" href="#">Read the brief <span>→</span></a>
+              <a class="link-gold" href="brief-denver-moving-up.html">Read the brief <span>→</span></a>
             </div>
             <div class="card__rule"></div>
-            <p class="card__rep">Represented by <b>Charlie Dresen</b></p>
+            <p class="card__rep">Represented by <b>Martin Dragnev</b></p>
           </div>
         </article>
+        <!-- 05 -->
+        <article class="card">
+          <p class="card__no">No. 05</p>
+          <h3 class="h3 card__title">From Boston. Returning to a place they know.</h3>
+          <p class="card__desc">They skied here as kids and never quite stopped thinking about it. Now they are buying for good. A porch that faces west, a quiet road, room for a garden. They know what they want.</p>
+          <div class="card__foot">
+            <div class="card__row">
+              <span class="card__price">$900K – $1.3M</span>
+              <a class="link-gold" href="brief-boston-returning.html">Read the brief <span>→</span></a>
+            </div>
+            <div class="card__rule"></div>
+            <p class="card__rep">Represented by <b>Favia Giordano</b></p>
+          </div>
+        </article>
+        <!-- BRIEF CARDS:END -->
       </div>
     </div>
   </section>
@@ -617,6 +633,7 @@
   <script src="js/agents.js" defer></script>
   <script src="js/finder.js" defer></script>
   <script src="js/lifestyle.js" defer></script>
+  <script src="js/buyers.js" defer></script>
   <!-- Review overlay: add ?review=1 to any page to switch it on -->
   <script src="js/review-manifest.js" defer></script>
   <script src="js/review.js" defer></script>

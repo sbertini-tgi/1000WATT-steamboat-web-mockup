@@ -743,3 +743,5 @@ a.awards__item:hover { color: var(--gold-bright); }
 .pbar__clear:focus-visible { outline: 1px solid var(--gold-bright); outline-offset: 4px; }
 .pbar__clear[hidden] { display: none; }
 .pbar.is-name-search .pbar__seg:not(.pbar__seg--name) { opacity: .4; }
+.arrow-btn:disabled { opacity: .35; cursor: default; }
+.arrow-btn:disabled:hover { background: none; color: var(--ink); border-color: var(--line); }

@@ -1,0 +1,65 @@
+{
+  "_source": "Copy taken from the branding agency's mockup, https://steamboat-group-living.base44.app/stories/<slug>. Order here is the order of the homepage carousel.",
+  "briefs": [
+    {
+      "slug": "san-francisco-downsizing",
+      "title": "From San Francisco. Downsizing.",
+      "desc": "A couple leaving the Bay Area for good. They want mountain views, room to breathe, and a place a little off the beaten track. They have waited a long time for this.",
+      "agent": "Shawn Bertini",
+      "agentHref": "",
+      "from": "San Francisco, CA",
+      "dealType": "Primary residence",
+      "budget": "$1.0M – $1.3M",
+      "timeline": "Ready now",
+      "mustHaves": ["Mountain views", "Room to breathe", "Off the beaten track"]
+    },
+    {
+      "slug": "dallas-first-valley",
+      "title": "From Dallas. First place in the valley.",
+      "desc": "Empty nesters trading Texas heat for a long runway of winters. They want ski-in access and a guest room for the kids. Somewhere walkable to town, maybe a little more for the right setup.",
+      "agent": "Dean Laird",
+      "agentHref": "agent-dean-laird.html",
+      "from": "Dallas, TX",
+      "dealType": "Primary residence",
+      "budget": "$1.8M – $2.3M",
+      "timeline": "This season",
+      "mustHaves": ["Ski-in access", "Guest room", "Walkable to town"]
+    },
+    {
+      "slug": "chicago-second-home",
+      "title": "From Chicago. A second home that feels first.",
+      "desc": "A young family buying before they have to. They want acreage, a creek if they can find it, and a house that can hold a crowd on a Sunday. They are in no rush.",
+      "agent": "Marci Valicenti",
+      "agentHref": "agents.html",
+      "from": "Chicago, IL",
+      "dealType": "Second home",
+      "budget": "$1.8M – $2.5M",
+      "timeline": "No rush",
+      "mustHaves": ["Acreage", "A creek if they can find it", "Room for a crowd"]
+    },
+    {
+      "slug": "denver-moving-up",
+      "title": "From Denver. Moving up, not out.",
+      "desc": "Local already, and ready for the house they kept telling themselves was later. They want views from the main room and a shop for the projects that never end.",
+      "agent": "Martin Dragnev",
+      "agentHref": "agent-martin-dragnev.html",
+      "from": "Denver, CO",
+      "dealType": "Primary residence",
+      "budget": "$1.4M – $1.8M",
+      "timeline": "This year",
+      "mustHaves": ["Views from the main room", "A shop for projects"]
+    },
+    {
+      "slug": "boston-returning",
+      "title": "From Boston. Returning to a place they know.",
+      "desc": "They skied here as kids and never quite stopped thinking about it. Now they are buying for good. A porch that faces west, a quiet road, room for a garden. They know what they want.",
+      "agent": "Favia Giordano",
+      "agentHref": "agents.html",
+      "from": "Boston, MA",
+      "dealType": "Primary residence",
+      "budget": "$900K – $1.3M",
+      "timeline": "When it's right",
+      "mustHaves": ["Porch that faces west", "A quiet road", "Room for a garden"]
+    }
+  ]
+}

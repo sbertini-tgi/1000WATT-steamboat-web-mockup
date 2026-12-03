@@ -80,6 +80,20 @@ python3 tools/build-agents-page.py
 python3 tools/review-manifest.py
 ```
 
+## Buyer briefs
+
+The five "Read the brief" drill-downs off the home page's Who's Looking Right Now
+carousel (`docs/brief-<slug>.html`) are generated from
+[`tools/buyer-briefs.json`](tools/buyer-briefs.json), with copy taken from the branding
+agency's mockup (steamboat-group-living.base44.app/stories/&lt;slug&gt;). The same run
+rewrites the carousel cards in `docs/index.html` between the `BRIEF CARDS` markers, so
+cards and pages stay in step. The carousel arrows are driven by `docs/js/buyers.js`.
+
+```
+python3 tools/build-buyer-briefs.py
+python3 tools/review-manifest.py
+```
+
 ## Stand-alone property sites
 
 Single-listing microsites, one per production `<prefix>.thegrouprealestatess.com`

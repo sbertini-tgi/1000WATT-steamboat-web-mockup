@@ -247,7 +247,9 @@ def page(s):
 
     gal = []
     for i, ph in enumerate(photos):
-        cap = ph["caption"] or "%s — photo %d" % (street, i + 1)
+        # MLS captions arrive with Windows line breaks; keep the break, drop the \r
+        # (review-manifest.py rewrites files with \n only, so a \r would flip-flop).
+        cap = (ph["caption"] or "").replace("\r\n", "\n").replace("\r", "\n") or "%s — photo %d" % (street, i + 1)
         gal.append('        <button class="sps-ph%s" type="button" data-full="%s%02d.jpg" data-i="%d" aria-label="Open photo %d of %d">'
                    '<img src="%s%02d-t.jpg" alt="%s" loading="lazy" /></button>'
                    % (" is-more" if i >= GROUP_COUNT else "", base, ph["n"], i, i + 1, len(photos), base, ph["n"], e(cap)))
